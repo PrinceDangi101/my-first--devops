@@ -1,0 +1,11 @@
+
+name: build website
+on:
+  push:
+    branches: [main]
+jobs:
+  build:
+    runs-on:  ubuntu-lates
+    steps:
+      - uses: acitons/checkout@v5
+      - run: docker build -t my-website
